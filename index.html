@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PUSAK | Public University Students Association of Kamalganj</title>
+  <meta name="description" content="PUSAK is a non-political, voluntary student-led association by Kamalganj students studying in public universities across Bangladesh.">
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/6/6b/Flag_of_Bangladesh_%28bordered%29.svg">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Loader Animation */
+    #loader {
+      opacity: 1;
+      transition: opacity 0.8s ease;
+    }
+    #loader.fade-out {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Custom Scroll Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Mobile Menu */
+    #mobile-menu {
+      transition: transform 0.4s ease;
+    }
+  </style>
+</head>
+
+<body class="bg-black text-white antialiased">
+
+  <!-- LOADER -->
+  <div id="loader" class="fixed inset-0 bg-black flex flex-col items-center justify-center z-50">
+    <h1 class="text-4xl font-extrabold mb-4">
+      <span class="text-green-500">PU</span><span class="text-white">SAK</span>
+    </h1>
+    <p class="text-white/70 italic">Connecting Minds, Building Future</p>
+    <div class="w-48 h-1 bg-gray-700 mt-4 rounded-full overflow-hidden">
+      <div id="loader-bar" class="h-full w-0 bg-green-500"></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 bg-black/70 backdrop-blur-md border-b border-white/10 z-40 h-16 flex items-center">
+    <div class="container mx-auto px-4 flex items-center justify-between">
+      <a href="#home" class="text-lg font-bold flex gap-1">
+        <span class="text-green-500">PU</span><span>SAK</span>
+      </a>
+
+      <ul class="hidden md:flex gap-6 text-white/80">
+        <li><a href="#home" class="hover:text-white">Home</a></li>
+        <li><a href="#about" class="hover:text-white">About Us</a></li>
+        <li><a href="#activities" class="hover:text-white">Activities</a></li>
+        <li><a href="#members" class="hover:text-white">Members</a></li>
+        <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+        <li><a href="#contact" class="hover:text-white">Contact</a></li>
+      </ul>
+
+      <button id="menu-btn" class="md:hidden flex flex-col gap-1">
+        <span class="w-6 h-0.5 bg-white"></span>
+        <span class="w-6 h-0.5 bg-white"></span>
+        <span class="w-6 h-0.5 bg-white"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="fixed top-0 right-0 w-64 h-full bg-black/95 transform translate-x-full z-50 p-6">
+    <button id="close-menu" class="text-white text-xl absolute right-4 top-4">&times;</button>
+    <nav class="mt-16 flex flex-col gap-4 text-lg">
+      <a href="#home" class="hover:text-green-400">Home</a>
+      <a href="#about" class="hover:text-green-400">About Us</a>
+      <a href="#activities" class="hover:text-green-400">Activities</a>
+      <a href="#members" class="hover:text-green-400">Members</a>
+      <a href="#gallery" class="hover:text-green-400">Gallery</a>
+      <a href="#contact" class="hover:text-green-400">Contact</a>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <section id="home" class="min-h-screen flex items-center justify-center text-center px-4 bg-[url('https://images.unsplash.com/photo-1552581234-26160f608093?auto=format&fit=crop&w=1200&q=60')] bg-cover bg-center relative">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative z-10 max-w-3xl">
+      <h1 class="text-5xl md:text-6xl font-extrabold mb-4">
+        <span class="text-green-500">PUSAK</span>  
+      </h1>
+      <p class="text-white/80 text-xl md:text-2xl mb-6">
+        Public University Students Association of Kamalganj
+      </p>
+      <a href="#about" class="px-6 py-3 border border-white/40 rounded-lg hover:bg-white/10">Learn More</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 reveal">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-6">About PUSAK</h2>
+      <div class="w-24 h-1 bg-green-500 mx-auto mb-10"></div>
+
+      <p class="text-white/80 max-w-3xl mx-auto text-center leading-relaxed">
+        PUSAK is a voluntary, non-political platform created by students from Kamalganj studying in public universities across Bangladesh.  
+        <br><br>
+        The purpose of this association is to unite talented and motivated students, work for society, support education, conduct research-based initiatives, and contribute to the well-being of the Kamalganj community.
+      </p>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES -->
+  <section id="activities" class="py-20 bg-black/40 reveal">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-6">Our Activities</h2>
+      <div class="w-24 h-1 bg-green-500 mx-auto mb-10"></div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 bg-zinc-900 rounded-xl border border-zinc-700">
+          <h3 class="text-xl font-bold mb-3">📘 Education Support</h3>
+          <p class="text-white/70">Scholarship guidance, university admission help, study camps for SSC & HSC students.</p>
+        </div>
+
+        <div class="p-6 bg-zinc-900 rounded-xl border border-zinc-700">
+          <h3 class="text-xl font-bold mb-3">🌧 Relief & Volunteering</h3>
+          <p class="text-white/70">Flood relief, winter cloth distribution, medical camp, emergency social support.</p>
+        </div>
+
+        <div class="p-6 bg-zinc-900 rounded-xl border border-zinc-700">
+          <h3 class="text-xl font-bold mb-3">🎤 Events & Seminars</h3>
+          <p class="text-white/70">Seminars, webinars, leadership workshops, soft-skill training sessions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERS -->
+  <section id="members" class="py-20 reveal">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6">Executive Committee</h2>
+      <div class="w-24 h-1 bg-green-500 mx-auto mb-10"></div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="bg-zinc-900 p-6 rounded-xl border border-zinc-700">
+          <h3 class="text-xl font-bold">President</h3>
+          <p class="text-white/70">Name Here</p>
+        </div>
+
+        <div class="bg-zinc-900 p-6 rounded-xl border border-zinc-700">
+          <h3 class="text-xl font-bold">General Secretary</h3>
+          <p class="text-white/70">Name Here</p>
+        </div>
+
+        <div class="bg-zinc-900 p-6 rounded-xl border border-zinc-700">
+          <h3 class="text-xl font-bold">Treasurer</h3>
+          <p class="text-white/70">Name Here</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-20 bg-black/40 reveal">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-6">Gallery</h2>
+      <div class="w-24 h-1 bg-green-500 mx-auto mb-10"></div>
+
+      <div class="grid md:grid-cols-3 gap-4">
+        <img src="https://source.unsplash.com/random/400x400?education" class="rounded-lg object-cover">
+        <img src="https://source.unsplash.com/random/401x400?volunteer" class="rounded-lg object-cover">
+        <img src="https://source.unsplash.com/random/402x400?students" class="rounded-lg object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 reveal">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+      <div class="w-24 h-1 bg-green-500 mx-auto mb-10"></div>
+
+      <p class="text-white/80 mb-4">Email: pusak.official@gmail.com</p>
+      <p class="text-white/80">Facebook Page: PUSAK Official</p>
+    </div>
+  </section>
+
+  <footer class="py-6 text-center text-white/60 border-t border-white/10">
+    © 2025 PUSAK. All Rights Reserved.
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Loader Progress Animation
+    let progress = 0;
+    const loaderBar = document.getElementById("loader-bar");
+
+    const loaderInterval = setInterval(() => {
+      progress += 3;
+      loaderBar.style.width = progress + "%";
+
+      if (progress >= 100) {
+        clearInterval(loaderInterval);
+        setTimeout(() => {
+          document.getElementById("loader").classList.add("fade-out");
+        }, 300);
+      }
+    }, 60);
+
+    // Mobile Menu
+    const menuBtn = document.getElementById("menu-btn");
+    const closeMenu = document.getElementById("close-menu");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.style.transform = "translateX(0)";
+    });
+
+    closeMenu.addEventListener("click", () => {
+      mobileMenu.style.transform = "translateX(100%)";
+    });
+
+    // Scroll Reveal Animation
+    const reveals = document.querySelectorAll(".reveal");
+    window.addEventListener("scroll", () => {
+      reveals.forEach((el) => {
+        const top = el.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+          el.classList.add("active");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
